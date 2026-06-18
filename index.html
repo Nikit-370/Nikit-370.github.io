@@ -12,21 +12,21 @@
 	<!--- basic page needs
     ================================================== -->
 	<meta charset="utf-8">
-	<title>Nikit Singh Kanyal</title>
+	<title>Nikit Singh Kanyal | Java Backend Developer | GCP ACE</title>
 	<meta name="description"
-		content="Nikit Singh Kanyal is a self made Ethical Hacker cum Test Engineer and is a BCA Student with the Specilization of CTIS i.e. Cloud Technology and Infomration Security in Maharishi University Of Information Technology">
+		content="Nikit Singh Kanyal is an aspiring Java Backend Developer, GCP Associate Cloud Engineer (ACE), and MCA Student at Integral University. Specialized in Java, Spring Boot, MySQL, REST APIs, and Selenium Automation Testing.">
 	<meta name="author" content="Nikit Singh Kanyal">
 	<meta name="keywords"
-		content="nikit, singh, Nikit, Singh, Nikit Singh Kanyal, Lucknow, lucknow, Developer ,develpoer ,Hacker, hacker, Security, security, cyber, Cyber, Ethical, ethical, web developer, android developer" />
+		content="Nikit Singh Kanyal, Java Backend Developer, Spring Boot Developer, GCP Associate Cloud Engineer, MCA Student, Lucknow Developer, REST APIs, MySQL SQL, Software Engineer, Selenium Automation Testing" />
 	<meta name="subject" content="Nikit Singh Kanyal Portfolio">
 	<meta name="copyright" content="Nikit Singh Kanyal">
 	<meta name="language" content="EN">
 	<meta name="robots" content="index, follow" />
-	<meta name="revised" content="Wednesday, August 17th, 2020, 2:28 AM" />
+	<meta name="revised" content="Thursday, June 18th, 2026, 12:45 PM" />
 	<meta name="abstract" content="Nikit Singh Kanyal">
-	<meta name="topic" content="Nikit Singh Kanyal portfolio">
+	<meta name="topic" content="Nikit Singh Kanyal Portfolio">
 	<meta name="summary"
-		content="This is Nikit Singh Kanyal's Portfolio Website who is a Ethical Hacker and a Test Engineer.">
+		content="Nikit Singh Kanyal's Portfolio Website - Aspiring Java Backend Developer, GCP Associate Cloud Engineer, and MCA Student.">
 	<meta name="Classification" content="Work, Business">
 	<meta name="author" content="Nikit Singh Kanyal, nikitsingh2001@gmail.com">
 	<meta name="designer" content="Nikit Singh Kanyal">
@@ -52,6 +52,7 @@
 	<link rel="stylesheet" href="css/base.css">
 	<link rel="stylesheet" href="css/main.css">
 	<link rel="stylesheet" href="css/vendor.css">
+	<link rel="stylesheet" href="css/custom.css">
 
 	<!-- script
    ================================================== -->
@@ -87,7 +88,7 @@
 					<ul class="main-navigation">
 						<li class="current"><a class="smoothscroll" href="#intro" title="">Home</a></li>
 						<li><a class="smoothscroll" href="#about" title="">About</a></li>
-						<li><a class="smoothscroll" href="#resume" title="">Resume</a></li>
+						<li><a class="smoothscroll" href="#resume" title="">Education</a></li>
 						<li><a class="smoothscroll" href="#portfolio" title="">Portfolio</a></li>
 						<li><a class="smoothscroll" href="#contact" title="">Contact</a></li>
 					</ul>
@@ -99,30 +100,80 @@
 	<!-- intro section
    ================================================== -->
 	<section id="intro">
+		<canvas id="hero-canvas" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none;"></canvas>
 		<div class="intro-overlay"></div>
-		<div class="intro-content">
-			<div class="row">
-				<div class="col-twelve">
-					<h5>Hello, Forks.</h5>
-					<h1>I<span style="color: #CC005F;">' </span>Nikit Singh Kanyal<span style="color: #CC005F;">.</span>
-					</h1>
+		<div class="intro-content" style="position: relative; z-index: 2;">
+			<div class="row intro-grid-row">
+				<div class="col-seven tab-full intro-text-side">
+					<h5>Hello, World.</h5>
+					<h1>I'm Nikit Singh Kanyal<span style="color: var(--accent-cyan);">.</span></h1>
 
-					<p class="intro-position">
-						<span>Ethical Hacker</span>
-						<span>Developer</span>
-						<span>Automation Test Engineer</span>
+					<p class="intro-tagline">
+						Aspiring Java Backend Developer eager to build efficient APIs, design databases, and learn scalable cloud systems.
 					</p>
 
-					<a class="button stroke smoothscroll" href="#about" title="">More About Me</a>
+					<p class="intro-position">
+						<span><i class="fa fa-code"></i> Java Backend Developer</span>
+						<span><i class="fa fa-cloud"></i> GCP ACE Certified</span>
+						<span><i class="fa fa-graduation-cap"></i> MCA Student</span>
+						<span><i class="fa fa-trophy"></i> TCS NQT Digital Qualifier</span>
+					</p>
+
+					<div class="intro-buttons">
+						<a class="button button-primary smoothscroll" href="#portfolio" title="">View Projects</a>
+						<a class="button stroke smoothscroll" href="#contact" title="">Let's Talk</a>
+					</div>
+				</div>
+
+				<div class="col-five tab-full intro-code-side">
+					<div class="mock-ide">
+						<div class="ide-header">
+							<div class="ide-dots">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+							</div>
+							<div class="ide-title"><i class="fa fa-file-code-o"></i> NikitService.java</div>
+						</div>
+						<div class="ide-body">
+							<pre><code><span class="code-keyword">package</span> com.nikit.portfolio;
+
+<span class="code-annotation">@RestController</span>
+<span class="code-keyword">public class</span> <span class="code-class">BackendDeveloper</span> {
+    <span class="code-annotation">@GetMapping</span>(<span class="code-string">"/dev"</span>)
+    <span class="code-keyword">public</span> <span class="code-type">Status</span> <span class="code-method">getDev</span>() {
+        <span class="code-keyword">return</span> <span class="code-type">Status</span>.builder()
+            .name(<span class="code-string">"Nikit Singh Kanyal"</span>)
+            .role(<span class="code-string">"Java Backend Dev"</span>)
+            .cloud(<span class="code-string">"GCP-ACE Certified"</span>)
+            .build();
+    }
+}</code></pre>
+						</div>
+						<div class="ide-terminal">
+							<div class="terminal-header"><i class="fa fa-terminal"></i> Terminal - Spring Boot</div>
+							<div class="terminal-body">
+<span class="term-green">  .   ____          _            __ _ _</span>
+<span class="term-green"> /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \</span>
+<span class="term-green">( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \</span>
+<span class="term-green"> \\/  ___)| |_)| | | | | || (_| |  ) ) ) )</span>
+<span class="term-green">  '  |____| .__|_| |_|_| |__\__, | / / / /</span>
+<span class="term-cyan"> :: Spring Boot ::                (v3.2.0)</span>
+
+<span class="log-line"><span class="log-time"></span>  INFO 14592 --- [           main] c.n.p.BackendDeveloper         : Connected to MySQL on port 3306</span>
+<span class="log-line"><span class="log-time"></span>  INFO 14592 --- [           main] c.n.p.BackendDeveloper         : Authorized GCP ACE Credentials</span>
+<span class="log-line"><span class="log-time"></span>  INFO 14592 --- [           main] c.n.p.BackendDeveloper         : Server running on port 8080... <span class="cursor">_</span></span>
+							</div>
+						</div>
+					</div>
 				</div>
 			</div>
 		</div> <!-- /intro-content -->
 
 		<ul class="intro-social">
-			<li><a href="https://www.linkedin.com/in/nikit-singh-kanyal-221201220/"><i class="fa fa-linkedin"></i></a>
-			</li>
-			<li><a href="https://www.instagram.com/sudo_eh_guy_nikit/"><i class="fa fa-instagram"></i></a></li>
-			<li><a href="https://github.com/Nikit-370/"><i class="fa fa-github"></i></a></li>
+			<li><a href="https://www.linkedin.com/in/eh-nikit-singh-kanyal/" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin"></i></a></li>
+			<li><a href="https://www.instagram.com/sudo_eh_guy_nikit/" target="_blank" rel="noopener noreferrer"><i class="fa fa-instagram"></i></a></li>
+			<li><a href="https://github.com/Nikit-370/" target="_blank" rel="noopener noreferrer"><i class="fa fa-github"></i></a></li>
 
 		</ul> <!-- /intro-social -->
 
@@ -130,7 +181,7 @@
 
 	<!-- about section
    ================================================== -->
-	<section id="about">
+	<section id="about" class="reveal">
 
 		<div class="row section-intro">
 			<div class="col-twelve">
@@ -147,7 +198,17 @@
 
 					<img src="images/profile-pic.jpg" alt="Nikit Singh Kanyal Picture">
 
-					<p class="lead">"Hungry Learner with <font color="#FF0077">millions of</font> dreams."</p>
+					<div class="intro-info-content">
+						<p class="lead">"Hungry Learner with <span style="color: var(--accent-cyan);">millions of</span> dreams."</p>
+						<div class="tech-stack-badges">
+							<span class="tech-badge"><i class="fa fa-code"></i> Java</span>
+							<span class="tech-badge"><i class="fa fa-cloud"></i> Google Cloud</span>
+							<span class="tech-badge"><i class="fa fa-database"></i> MySQL</span>
+							<span class="tech-badge"><i class="fa fa-terminal"></i> Python / Linux</span>
+							<span class="tech-badge"><i class="fa fa-check-square-o"></i> Selenium</span>
+						</div>
+					</div>
+
 				</div>
 
 			</div>
@@ -156,12 +217,9 @@
 		<div class="row about-content">
 			<div class="col-six tab-full">
 				<h3>Profile</h3>
-				<p>A Computer Science (CS) BCA Student from Maharishi University of Information Technology with
-					excellent academic background skillset.
-					Experienced in Web, Programming, Development, Cloud Tech, Cyber Security, Android
-					Development.
-					I am well versed with APIs, Python, Java, Selenium, and basics of JavaScript & CSS and
-					many more.</p>
+				<p>A passionate Software Developer and MCA Student at Integral University with a strong interest in Backend Development, Database Systems, Cloud Computing, and Software Engineering.
+					Google Cloud Associate Cloud Engineer (ACE) certified and TCS NQT 2026 Digital Role qualifier.
+					Experienced in building enterprise-grade Java web applications, REST APIs, manual & automation testing (Selenium), and database design (MySQL, SQL).</p>
 
 				<ul class="info-list">
 					<li>
@@ -174,11 +232,11 @@
 					</li>
 					<li>
 						<strong>Website:</strong>
-						<span><a href="#">Nikit-370.github.io</a></span>
+						<span><a href="https://Nikit-370.github.io" target="_blank">Nikit-370.github.io</a></span>
 					</li>
 					<li>
 						<strong>Email:</strong>
-						<span><a href="https://gmail.com" type="_blank">nikitsingh2001@gmail.com</a></span>
+						<span><a href="mailto:nikitsingh2001@gmail.com" target="_blank">nikitsingh2001@gmail.com</a></span>
 					</li>
 				</ul> <!-- /info-list -->
 			</div>
@@ -188,32 +246,35 @@
 				<h3>Languages</h3>
 				<p>
 					<!-- <strong>Languages:</strong><br /> -->
-					<b>English :</b><br /> Read, Write, Speak : <i>Intermediate</i><br />
-					<b>Hindi :</b><br /> Read, Write, Speak : <i>Native</i><br />
+					<b>1. Java</b> (Data Structures & Algorithms, Spring Boot, JDBC, Hibernate)<br />
+					<b>2. Python</b> (Scripting, Automation, Machine Learning)<br />
+					<b>3. MySQL</b> (Database Management System, SQL Queries)<br />
+					<b>4. HTML/CSS/JavaScript</b> (Frontend Design)<br />
+					<b>5. Selenium</b> (Testing Automation Framework)<br />
 				</p>
 
 				<h3>Skills</h3>
 
 				<ul class="skill-bars">
 					<li>
-						<div class="progress percent90"><span>90%</span></div>
-						<strong>VAPT | OSWAP | Linux</strong>
+						<div class="progress percent90"></div>
+						<strong>Java | Spring Boot | Python</strong>
 					</li>
 					<li>
-						<div class="progress percent90"><span>90%</span></div>
-						<strong>Java | Python</strong>
+						<div class="progress percent90"></div>
+						<strong>VAPT | OWASP | Linux Security</strong>
 					</li>
 					<li>
-						<div class="progress percent80"><span>80%</span></div>
-						<strong>Web Stack</strong>
+						<div class="progress percent90"></div>
+						<strong>Manual | Automation Testing (Selenium)</strong>
 					</li>
 					<li>
-						<div class="progress percent90"><span>90%</span></div>
-						<strong>Manual | Automation Testing</strong>
+						<div class="progress percent80"></div>
+						<strong>Backend Web Stack (MySQL, REST APIs)</strong>
 					</li>
 					<li>
-						<div class="progress percent80"><span>80%</span></div>
-						<strong>Networking | OS</strong>
+						<div class="progress percent80"></div>
+						<strong>Networking | Operating Systems</strong>
 					</li>
 				</ul> <!-- /skill-bars -->
 			</div>
@@ -223,7 +284,7 @@
 			<div class="col-twelve">
 				<a href="#contact" title="Hire Me" class="button stroke smoothscroll">Hire Me</a>
 				<a href="https://drive.google.com/drive/folders/1QavKR3BdKAIcF83SvRnmkVLJRVJQNNyV"
-					title="Download/View CV" class="button button-primary">Download CV</a>
+					title="Download/View CV" target="_blank" class="button button-primary">Download CV</a>
 			</div>
 		</div>
 	</section> <!-- /process-->
@@ -231,22 +292,120 @@
 
 	<!-- resume Section
    ================================================== -->
-	<section id="resume" class="grey-section">
+	<section id="resume" class="grey-section reveal">
 
 		<div class="row section-intro">
 			<div class="col-twelve">
+				<h5>Education & Training</h5>
 				<h2>More of my Credentials</h2>
 			</div>
 		</div> <!-- /section-intro-->
 
 		<div class="row resume-timeline">
-			<div class="col-twelve resume-header">
-				<h2>Education & Training</h2>
-			</div> <!-- /resume-header -->
-			<div class="col-twelve">
+
+			<!-- Column 1: Education -->
+			<div class="col-six tab-full">
+				<div class="resume-header">
+					<h2>Education</h2>
+				</div> <!-- /resume-header -->
+
 				<div class="timeline-wrap">
 
-					<!-- /timeline-block -->
+					<div class="timeline-block">
+						<div class="timeline-ico">
+							<i class="fa fa-graduation-cap"></i>
+						</div>
+						<div class="timeline-header">
+							<h3>Master Degree (MCA)</h3>
+							<p>2024 - 2026</p>
+						</div>
+						<div class="timeline-content">
+							<h4><a href="https://iul.ac.in/">Integral University</a></h4>
+							<p>Currently pursuing a Master of Computer Applications (MCA) with a focus on advanced Software Engineering, Database Systems, and Cloud Technologies.</p>
+						</div>
+					</div> <!-- /timeline-block -->
+
+					<div class="timeline-block">
+						<div class="timeline-ico">
+							<i class="fa fa-graduation-cap"></i>
+						</div>
+						<div class="timeline-header">
+							<h3>Bachelor Degree (BCA)</h3>
+							<p>2020 - 2023</p>
+						</div>
+						<div class="timeline-content">
+							<h4><a href="https://muit.in/">Maharishi University Of Information Technology</a></h4>
+							<p>I hold a Bachelor's degree in Computer Applications (BCA) with a specialization in Cloud Computing and Information Technology (CTIS) from MUIT, Lucknow. This educational background has equipped me with a solid foundation in computer science principles, which I consistently utilize to improve and expand my skill set.</p>
+						</div>
+					</div> <!-- /timeline-block -->
+
+					<div class="timeline-block">
+						<div class="timeline-ico">
+							<i class="fa fa-book"></i>
+						</div>
+						<div class="timeline-header">
+							<h3>Intermediate</h3>
+							<p>2020</p>
+						</div>
+						<div class="timeline-content">
+							<h4><a href="https://www.nios.ac.in/">National Insititute of Open Schooling</a></h4>
+							<p>I completed my Intermediate education from the National Institute of Open Schooling (NIOS) in Lucknow. This experience provided me with a flexible and diverse learning environment, fostering my academic growth and preparing me for the challenges ahead in my educational and professional journey.</p>
+						</div>
+					</div> <!-- /timeline-block -->
+
+					<div class="timeline-block">
+						<div class="timeline-ico">
+							<i class="fa fa-book"></i>
+						</div>
+						<div class="timeline-header">
+							<h3>High School</h3>
+							<p>2018</p>
+						</div>
+						<div class="timeline-content">
+							<h4><a href="https://www.cmseducation.org/">City Montessori School</a></h4>
+							<p>I completed my high school education at CMS in Lucknow. This period played a significant role in shaping my academic foundation and instilling in me the values of diligence and perseverance, which continue to guide me in my pursuit of excellence.</p>
+						</div>
+					</div> <!-- /timeline-block -->
+
+				</div> <!-- /timeline-wrap -->
+			</div> <!-- /col-six -->
+
+			<!-- Column 2: Training & Internships -->
+			<div class="col-six tab-full">
+				<div class="resume-header">
+					<h2>Training & Internships</h2>
+				</div> <!-- /resume-header -->
+
+				<div class="timeline-wrap">
+
+					<div class="timeline-block">
+						<div class="timeline-ico">
+							<i class="fa fa-trophy"></i>
+						</div>
+						<div class="timeline-header">
+							<h3>TCS NQT 2026</h3>
+							<p>Digital Role Qualifier</p>
+						</div>
+						<div class="timeline-content">
+							<h4>Tata Consultancy Services</h4>
+							<p>Qualified the TCS National Qualifier Test for the Digital Role, demonstrating advanced problem-solving, algorithmic thinking, and coding proficiency.</p>
+						</div>
+					</div> <!-- /timeline-block -->
+
+					<div class="timeline-block">
+						<div class="timeline-ico">
+							<i class="fa fa-certificate"></i>
+						</div>
+						<div class="timeline-header">
+							<h3>Google Cloud Certified</h3>
+							<p>2024 - 2027</p>
+						</div>
+						<div class="timeline-content">
+							<h4>Associate Cloud Engineer (ACE)</h4>
+							<p>Certified Associate Cloud Engineer, skilled in setting up cloud solution environments, planning/configuring cloud services, and managing access and security on GCP.</p>
+						</div>
+					</div> <!-- /timeline-block -->
+
 					<div class="timeline-block">
 						<div class="timeline-ico">
 							<i class="fa fa-briefcase"></i>
@@ -257,126 +416,49 @@
 						</div>
 						<div class="timeline-content">
 							<h4><a href="https://www.qspiders.com/">QSpiders Training Insititute</a></h4>
-							<p>I was engaged in Software Testing Training, honing my proficiency in Core Java, SQL,
-								Manual Testing,
-								and Automation Testing. This comprehensive approach equips me with the essential skills
-								to thoroughly
-								assess software functionalities, ensuring robust performance and reliability.
-							</p>
+							<p>I was engaged in Software Testing Training, honing my proficiency in Core Java, SQL, Manual Testing, and Automation Testing. This comprehensive approach equips me with the essential skills to thoroughly assess software functionalities, ensuring robust performance and reliability.</p>
 						</div>
-						<!-- /timeline-block -->
+					</div> <!-- /timeline-block -->
 
-						<!-- /timeline-block -->
-						<div class="timeline-block">
-							<div class="timeline-ico">
-								<i class="fa fa-briefcase"></i>
-							</div>
-							<div class="timeline-header">
-								<h3>Bug Hunting Internship</h3>
-								<p>2022 - 2022</p>
-							</div>
-							<div class="timeline-content">
-								<h4><a href="https://www.hackerone.com/">HackerOne</a></h4>
-								<p>We're a cybersecurity firm focused on attack resistance management. By combining the
-									expertise of
-									ethical hackers with asset discovery, continuous assessment, and process
-									enhancement, we pinpoint
-									and eliminate vulnerabilities in your digital defenses.
-								</p>
-							</div>
-						</div> <!-- /timeline-block -->
-
-						<!-- /timeline-block -->
-						<div class="timeline-block">
-							<div class="timeline-ico">
-								<i class="fa fa-briefcase"></i>
-							</div>
-							<div class="timeline-header">
-								<h3>Python Shell Scripting Internship</h3>
-								<p>2020 - 2023</p>
-							</div>
-							<div class="timeline-content">
-								<h4><a href="https://threatguardians.com/">Threat Guardians</a></h4>
-								<p>ThreatGuardians offers advanced cybersecurity services, including threat detection,
-									vulnerability
-									assessments, and incident response. Their proactive approach aims to protect
-									businesses and individuals
-									from online threats using cutting-edge technology and expertise.
-								</p>
-							</div>
-						</div> <!-- /timeline-block -->
-
-						<!-- /timeline-block -->
-						<div class="timeline-block">
-							<div class="timeline-ico">
-								<i class="fa fa-briefcase"></i>
-							</div>
-							<div class="timeline-header">
-								<h3>Bachelor Degree</h3>
-								<p>2020 - 2023</p>
-							</div>
-							<div class="timeline-content">
-								<h4><a href="https://muit.in/">Maharishi University Of Information Technology</a></h4>
-								<p>I hold a Bachelor's degree in Computer Applications (BCA) with a specialization in
-									Cloud Computing and Information Technology (CTIS) from MUIT, Lucknow. This
-									educational background has equipped me with a solid foundation in computer science
-									principles, which I consistently utilize to improve and expand my skill set.
-								</p>
-							</div>
-						</div> <!-- /timeline-block -->
-
-						<!-- /timeline-block -->
-						<div class="timeline-block">
-							<div class="timeline-ico">
-								<i class="fa fa-briefcase"></i>
-							</div>
-							<div class="timeline-header">
-								<h3>Intermediate</h3>
-								<p>2020</p>
-							</div>
-							<div class="timeline-content">
-								<h4><a href="https://www.nios.ac.in/">National Insititute of Open Schooling</a></h4>
-								<p>I completed my Intermediate education from the National Institute of Open Schooling
-									(NIOS) in Lucknow. This
-									experience provided me with a flexible and diverse learning environment, fostering
-									my academic growth and
-									preparing me for the challenges ahead in my educational and professional journey.
-								</p>
-							</div>
+					<div class="timeline-block">
+						<div class="timeline-ico">
+							<i class="fa fa-shield"></i>
 						</div>
-						<!-- /timeline-block -->
+						<div class="timeline-header">
+							<h3>Bug Hunting Internship</h3>
+							<p>2022</p>
+						</div>
+						<div class="timeline-content">
+							<h4><a href="https://www.hackerone.com/">HackerOne</a></h4>
+							<p>We're a cybersecurity firm focused on attack resistance management. By combining the expertise of ethical hackers with asset discovery, continuous assessment, and process enhancement, we pinpoint and eliminate vulnerabilities in your digital defenses.</p>
+						</div>
+					</div> <!-- /timeline-block -->
 
-						<!-- /timeline-block -->
-						<div class="timeline-block">
-							<div class="timeline-ico">
-								<i class="fa fa-briefcase"></i>
-							</div>
-							<div class="timeline-header">
-								<h3>High School</h3>
-								<p>2018</p>
-							</div>
-							<div class="timeline-content">
-								<h4><a href="https://www.cmseducation.org/">City Montessori School</a></h4>
-								<p>I completed my high school education at CMS in Lucknow. This period played a
-									significant role in shaping my
-									academic foundation and instilling in me the values of diligence and perseverance,
-									which continue to guide me
-									in my pursuit of excellence.</p>
-							</div>
-						</div> <!-- /timeline-block -->
+					<div class="timeline-block">
+						<div class="timeline-ico">
+							<i class="fa fa-briefcase"></i>
+						</div>
+						<div class="timeline-header">
+							<h3>Python Shell Scripting Internship</h3>
+							<p>2023</p>
+						</div>
+						<div class="timeline-content">
+							<h4><a href="https://threatguardians.com/">Threat Guardians</a></h4>
+							<p>ThreatGuardians offers advanced cybersecurity services, including threat detection, vulnerability assessments, and incident response. Their proactive approach aims to protect businesses and individuals from online threats using cutting-edge technology and expertise.</p>
+						</div>
+					</div> <!-- /timeline-block -->
 
-					</div> <!-- /timeline-wrap -->
+				</div> <!-- /timeline-wrap -->
+			</div> <!-- /col-six -->
 
-				</div> <!-- /col-twelve -->
-
-			</div> <!-- /resume-timeline -->
+		</div> <!-- /resume-timeline -->
 
 	</section> <!-- /features -->
 
 
 	<!-- Portfolio Section
    ================================================== -->
-	<section id="portfolio">
+	<section id="portfolio" class="reveal">
 
 		<div class="row section-intro">
 			<div class="col-twelve">
@@ -389,235 +471,193 @@
 		</div> <!-- /section-intro-->
 
 		<div class="row portfolio-content">
-
 			<div class="col-twelve">
-
-				<!-- portfolio-wrapper -->
-				<div id="folio-wrapper" class="block-1-2 block-mob-full stack">
-
-					<div class="bgrid folio-item">
-						<div class="item-wrap">
-							<img src="images/portfolio/live-sketch.png" alt="Live Sketch Using Python">
-							<a href="#modal-08" class="overlay">
-								<div class="folio-item-table">
-									<div class="folio-item-cell">
-										<h3 class="folio-title">Live Sketch App</h3>
-										<span class="folio-types">
-											Python Flask Development
-										</span>
-									</div>
-								</div>
-							</a>
-						</div>
-					</div> <!-- /folio-item -->
-
-					<div class="bgrid folio-item">
-						<div class="item-wrap">
-							<img src="images/portfolio/vehicles-detection.png" alt="Detect and Count Vechicles">
-							<a href="#modal-07" class="overlay">
-								<div class="folio-item-table">
-									<div class="folio-item-cell">
-										<h3 class="folio-title">Live Vechicles Count App</h3>
-										<span class="folio-types">
-											Python Flask Development
-										</span>
-									</div>
-								</div>
-							</a>
-						</div>
-					</div> <!-- /folio-item -->
-
-					<div class="bgrid folio-item">
-						<div class="item-wrap">
-							<img src="images/portfolio/Amazon-clone.png" alt="Show World Film Directory Website">
-							<a href="#modal-06" class="overlay">
-								<div class="folio-item-table">
-									<div class="folio-item-cell">
-										<h3 class="folio-title">Amazon Clone</h3>
-										<span class="folio-types">
-											Flutter App Development
-										</span>
-									</div>
-								</div>
-							</a>
-						</div>
-					</div> <!-- /folio-item -->
-
-					<div class="bgrid folio-item">
-						<div class="item-wrap">
-							<img src="images/portfolio/Sanke-game.png" alt="HospiPro">
-							<a href="#modal-05" class="overlay">
-								<div class="folio-item-table">
-									<div class="folio-item-cell">
-										<h3 class="folio-title">Snake Game GUI</h3>
-										<span class="folio-types">
-											Python Game Development
-										</span>
-									</div>
-								</div>
-							</a>
-						</div>
-					</div> <!-- /folio-item -->
-
-					<div class="bgrid folio-item">
-						<div class="item-wrap">
-							<img src="images/portfolio/Egg-catcher.png" alt="Egg Catcher">
-							<a href="#modal-04" class="overlay">
-								<div class="folio-item-table">
-									<div class="folio-item-cell">
-										<h3 class="folio-title">Egg Catcher Using Tkinter</h3>
-										<span class="folio-types">
-											Python Game Development
-										</span>
-									</div>
-								</div>
-							</a>
-						</div>
-					</div> <!-- /folio-item -->
-
-					<div class="bgrid folio-item">
-						<div class="item-wrap">
-							<img src="images/portfolio/portfolio-website.png" alt="Portfolio">
-							<a href="#modal-01" class="overlay">
-								<div class="folio-item-table">
-									<div class="folio-item-cell">
-										<h3 class="folio-title">My Portfolio</h3>
-										<span class="folio-types">
-											Website Development
-										</span>
-									</div>
-								</div>
-							</a>
-						</div>
-					</div> <!-- /folio-item -->
-					<!-- modal popups - begin
-	            ============================================================= -->
-					<div id="modal-07" class="popup-modal slider mfp-hide">
-
-						<div class="media">
-							<img src="images/portfolio/vehicles-detection.png" alt="Vehicles Detaion" />
-						</div>
-
-						<div class="description-box">
-							<h4>Flask Application for Vechicle Dection</h4>
-							<p>This Flask app, developed using Python, is designed to accurately count and detect
-								vehicles.</p>
-							<div class="categories">Python App Development</div>
-						</div>
-						<div class="link-box">
-							<a href="https://github.com/Nikit-370/Detect-and-Count-Vehicle-using-Flask">App</a>
-							<a href="#" class="popup-modal-dismiss">Close</a>
-						</div>
-					</div> <!-- /modal-08 -->
-					<div id="modal-08" class="popup-modal slider mfp-hide">
-
-						<div class="media">
-							<img src="images/portfolio/live-sketch.png" alt="Live Sketch Flask app" />
-						</div>
-
-						<div class="description-box">
-							<h4>Python Application for Webcam to Sektch</h4>
-							<p>Make a sektch of the objects visible in Webcam App made using Python and Flask.</p>
-							<div class="categories">Python Game Development</div>
-						</div>
-						<div class="link-box">
-							<a href="https://github.com/Nikit-370/Live-Webcam-Sketch-using-Python">Details</a>
-							<a href="#" class="popup-modal-dismiss">Close</a>
-						</div>
-					</div> <!-- /modal-07 -->
-
-					<div id="modal-06" class="popup-modal slider mfp-hide">
-						<div class="media">
-							<img src="images/portfolio/Amazon-clone.png" alt="Amazon App Clone" />
-						</div>
-
-						<div class="description-box">
-							<h4>Amazon App Clone</h4>
-							<p>Amazon App clone made using Dart, Flutter, HTML, CSS.</p>
-							<div class="categories">Android App Development</div>
-						</div>
-
-						<div class="link-box">
-							<a href="https://github.com/Nikit-370/Amazon-Clone-using-Flutter">Details</a>
-							<a href="#" class="popup-modal-dismiss">Close</a>
-						</div>
-					</div> <!-- /modal-06 -->
-
-					<div id="modal-05" class="popup-modal slider mfp-hide">
-
-						<div class="media">
-							<img src="images/portfolio/Sanke-game.png" alt="Snake Game" />
-						</div>
-
-						<div class="description-box">
-							<h4>Snake Game</h4>
-							<p>Tkinter application made using python in which you can play snake game.</p>
-
-							<div class="categories">Python Game Development</div>
-						</div>
-
-						<div class="link-box">
-							<a href="https://github.com/Nikit-370/Snake-game">Details</a>
-							<a href="#" class="popup-modal-dismiss">Close</a>
-						</div>
-
-					</div>
-					<!-- /modal-05 -->
-
-					<div id="modal-04" class="popup-modal slider mfp-hide">
-
-						<div class="media">
-							<img src="images/portfolio/Egg-catcher.png" alt="Button Press" />
-						</div>
-
-						<div class="description-box">
-							<h4>Egg Catcher</h4>
-							<p>Tkinter application made using Python is a game in which you have to collect eggs in the
-								basket.</p>
-							<div class="categories">Android App Development</div>
-						</div>
-
-						<div class="link-box">
-							<a href="https://github.com/Nikit-370/Egg-Catcher-Game-in-Python">Details</a>
-							<a href="#" class="popup-modal-dismiss">Close</a>
-						</div>
-
-					</div> <!-- /modal-04 -->
-
-					<div id="modal-03" class="popup-modal slider mfp-hide">
-
-						<div class="media">
-							<img src="images/portfolio/modals/m-guestin.JPG" alt="GuestIn" />
-						</div>
-
-						<div id="modal-01" class="popup-modal slider mfp-hide">
-
-							<div class="media">
-								<img src="images/portfolio/portfolio-website.png" alt="Portfolio" />
+				<div class="projects-grid">
+					<!-- Project 1: Student Management System -->
+					<div class="project-card">
+						<div class="project-card-header">
+							<div class="project-icon-box">
+								<i class="fa fa-database"></i>
 							</div>
-
-							<div class="description-box">
-								<h4>Portfolio</h4>
-								<p>My Portfolio Website made using HTML5, CSS3, JavaScript.</p>
-								<div class="categories">Website Development</div>
+							<h3 class="project-title">Student Management System</h3>
+						</div>
+						<div class="project-card-body">
+							<p class="project-description">
+								A full CRUD-based web application developed following the MVC architecture. It allows users to add, view, update, and delete student records with a clean JSP/Servlet UI and MySQL database persistence.
+							</p>
+							<div class="project-role">
+								<strong>Role:</strong> Built the entire MVC web application, implemented the database access objects (DAO), configured the Tomcat server environment, and created responsive frontend JSP templates.
 							</div>
-
-							<div class="link-box">
-								<a href="https://github.com/Nikit-370/Nikit-370.github.io">Details</a>
-								<a href="#" class="popup-modal-dismiss">Close</a>
+						</div>
+						<div class="project-card-footer">
+							<div class="project-tech-stack">
+								<span class="tech-tag">Java</span>
+								<span class="tech-tag">JSP</span>
+								<span class="tech-tag">Servlet</span>
+								<span class="tech-tag">JDBC</span>
+								<span class="tech-tag">MySQL</span>
+								<span class="tech-tag">Tomcat</span>
 							</div>
+							<a href="https://github.com/Nikit-370/Student-Management-System" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+								<i class="fa fa-github"></i> View Repository
+							</a>
+						</div>
+					</div> <!-- /project-card -->
 
-						</div> <!-- /modal-01 -->
+					<!-- Project 2: Shopping Product Filter & Wishlist System -->
+					<div class="project-card">
+						<div class="project-card-header">
+							<div class="project-icon-box">
+								<i class="fa fa-shopping-cart"></i>
+							</div>
+							<h3 class="project-title">Shopping Product Filter</h3>
+						</div>
+						<div class="project-card-body">
+							<p class="project-description">
+								A console-based online shopping simulator that allows browsing, searching, and filtering of clothing products by brand, price, or color. Includes custom sorting via Comparator interfaces and wishlist management.
+							</p>
+							<div class="project-role">
+								<strong>Role:</strong> Developed the core logic using Java OOP principles, designed custom Comparators for sorting, and utilized collections to build the wishlist storage subsystem.
+							</div>
+						</div>
+						<div class="project-card-footer">
+							<div class="project-tech-stack">
+								<span class="tech-tag">Java</span>
+								<span class="tech-tag">OOP</span>
+								<span class="tech-tag">Collections</span>
+								<span class="tech-tag">Comparator</span>
+							</div>
+							<a href="https://github.com/Nikit-370/Shopping-Product-Filter-Wishlist-System" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+								<i class="fa fa-github"></i> View Repository
+							</a>
+						</div>
+					</div> <!-- /project-card -->
 
+					<!-- Project 3: Phishguard -->
+					<div class="project-card">
+						<div class="project-card-header">
+							<div class="project-icon-box">
+								<i class="fa fa-shield"></i>
+							</div>
+							<h3 class="project-title">PhishGuard ML</h3>
+						</div>
+						<div class="project-card-body">
+							<p class="project-description">
+								An ML-powered phishing URL detection system featuring a Flask web app with user dashboards, scan logs, WHOIS data enrichment, and a scikit-learn classification model analyzing 17 structural URL features.
+							</p>
+							<div class="project-role">
+								<strong>Role:</strong> Programmed the backend REST API in Flask, integrated the machine learning model, designed SQL schemas with SQLAlchemy, and created the responsive frontend panels.
+							</div>
+						</div>
+						<div class="project-card-footer">
+							<div class="project-tech-stack">
+								<span class="tech-tag">Python</span>
+								<span class="tech-tag">Flask</span>
+								<span class="tech-tag">SQLAlchemy</span>
+								<span class="tech-tag">scikit-learn</span>
+								<span class="tech-tag">SQLite</span>
+							</div>
+							<a href="https://github.com/Nikit-370/Phishguard" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+								<i class="fa fa-github"></i> View Repository
+							</a>
+						</div>
+					</div> <!-- /project-card -->
 
-						<!-- modal popups - end
-	            ============================================================= -->
+					<!-- Project 4: Java DSA Quick Revision -->
+					<div class="project-card">
+						<div class="project-card-header">
+							<div class="project-icon-box">
+								<i class="fa fa-code"></i>
+							</div>
+							<h3 class="project-title">Java DSA Revision</h3>
+						</div>
+						<div class="project-card-body">
+							<p class="project-description">
+								An educational repository containing implementations of core and intermediate Data Structures and Algorithms in Java. Features separate driver files, complexity analysis, and step-by-step commentary.
+							</p>
+							<div class="project-role">
+								<strong>Role:</strong> Wrote and organized the entire code suite from scratch, detailing implementations for sorting algorithms, stacks, queues, linked lists, trees, graphs, dynamic programming, and backtracking.
+							</div>
+						</div>
+						<div class="project-card-footer">
+							<div class="project-tech-stack">
+								<span class="tech-tag">Java</span>
+								<span class="tech-tag">OOP</span>
+								<span class="tech-tag">Algorithms</span>
+								<span class="tech-tag">DSA</span>
+							</div>
+							<a href="https://github.com/Nikit-370/Java-DSA-Quick-Revision" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+								<i class="fa fa-github"></i> View Repository
+							</a>
+						</div>
+					</div> <!-- /project-card -->
 
-					</div> <!-- /portfolio-wrapper -->
+					<!-- Project 5: To-Do-List -->
+					<div class="project-card">
+						<div class="project-card-header">
+							<div class="project-icon-box">
+								<i class="fa fa-check-square-o"></i>
+							</div>
+							<h3 class="project-title">To-Do List App</h3>
+						</div>
+						<div class="project-card-body">
+							<p class="project-description">
+								A Java command-line interface application for task tracking, allowing users to add, modify, and delete items. Features a custom state-based undo manager for restorations and file-based state serialization.
+							</p>
+							<div class="project-role">
+								<strong>Role:</strong> Designed the application state workflow, implemented the deletion undo feature, and handled file read/write operations for persistent storage.
+							</div>
+						</div>
+						<div class="project-card-footer">
+							<div class="project-tech-stack">
+								<span class="tech-tag">Java</span>
+								<span class="tech-tag">File I/O</span>
+								<span class="tech-tag">OOP</span>
+								<span class="tech-tag">Collections</span>
+							</div>
+							<a href="https://github.com/Nikit-370/To-Do-List" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+								<i class="fa fa-github"></i> View Repository
+							</a>
+						</div>
+					</div> <!-- /project-card -->
 
-				</div> <!-- /twelve -->
-
-			</div> <!-- /portfolio-content -->
+					<!-- Project 6: LanDrop-Mobile -->
+					<div class="project-card">
+						<div class="project-card-header">
+							<div class="project-icon-box">
+								<i class="fa fa-wifi"></i>
+							</div>
+							<h3 class="project-title">LAN Drop Mobile</h3>
+						</div>
+						<div class="project-card-body">
+							<p class="project-description">
+								A regional peer-to-peer file sharing app that allows seamless wireless file transfers between Android devices and any browser on the local Wi-Fi. Vibe coded with Gemini 3.5 Flash in Google AI Studio, featuring a self-healing port recovery network system.
+							</p>
+							<div class="project-role">
+								<strong>Role:</strong> Vibe coded the Jetpack Compose Android client and embedded local server using Gemini 3.5 Flash and Google AI Studio; designed the self-healing port recovery system and Room SQLite storage.
+							</div>
+						</div>
+						<div class="project-card-footer">
+							<div class="project-tech-stack">
+								<span class="tech-tag">Kotlin</span>
+								<span class="tech-tag">Compose</span>
+								<span class="tech-tag">Gemini 3.5 Flash</span>
+								<span class="tech-tag">AI Studio</span>
+								<span class="tech-tag">Room DB</span>
+							</div>
+							<a href="https://github.com/Nikit-370/LanDrop-Mobile" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+								<i class="fa fa-github"></i> View Repository
+							</a>
+						</div>
+					</div> <!-- /project-card -->
+				</div>
+				<div class="more-projects-container">
+					<a href="https://github.com/Nikit-370/" target="_blank" rel="noopener noreferrer" class="more-projects-btn">
+						<i class="fa fa-github"></i> More Projects on GitHub
+					</a>
+				</div>
+			</div>
+		</div>
 
 	</section> <!-- /portfolio -->
 
@@ -691,7 +731,7 @@
 
 	<!-- contact
    ================================================== -->
-	<section id="contact">
+	<section id="contact" class="reveal">
 
 		<div class="row section-intro">
 			<div class="col-twelve">
@@ -779,7 +819,7 @@
 
 				<h5>Email Me At</h5>
 
-				<p>nikitsingh2001gmail.com<br>
+				<p><a href="mailto:nikitsingh2001@gmail.com">nikitsingh2001@gmail.com</a><br>
 				</p>
 
 			</div>
@@ -792,7 +832,7 @@
 
 				<h5>Ping Me At</h5>
 
-				<p>WhatsApp Number (<a href="https://wa.me/9695504554">NSK</a>)
+				<p>WhatsApp Number (<a href="https://wa.me/919695504554" target="_blank" rel="noopener noreferrer">NSK</a>)
 				</p>
 			</div>
 
@@ -809,10 +849,9 @@
 			<div class="col-six tab-full pull-right social">
 
 				<ul class="footer-social">
-					<li><a href="https://www.linkedin.com/in/nikit-singh-kanyal-221201220/"><i
-								class="fa fa-linkedin"></i></a></li>
-					<li><a href="https://www.instagram.com/sudo_eh_guy_nikit/"><i class="fa fa-instagram"></i></a></li>
-					<li><a href="https://github.com/Nikit-370/"><i class="fa fa-github"></i></a></li>
+					<li><a href="https://www.linkedin.com/in/eh-nikit-singh-kanyal/" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin"></i></a></li>
+					<li><a href="https://www.instagram.com/sudo_eh_guy_nikit/" target="_blank" rel="noopener noreferrer"><i class="fa fa-instagram"></i></a></li>
+					<li><a href="https://github.com/Nikit-370/" target="_blank" rel="noopener noreferrer"><i class="fa fa-github"></i></a></li>
 
 				</ul>
 
@@ -820,7 +859,7 @@
 
 			<div class="col-six tab-full">
 				<div class="copyright">
-					<span> Portfolio by <a href="https://www.linkedin.com/in/nikit-singh-kanyal-221201220/">Nikit Singh
+					<span> Portfolio by <a href="https://www.linkedin.com/in/eh-nikit-singh-kanyal/">Nikit Singh
 							Kanyal ©</a></span>
 				</div>
 			</div>
@@ -841,6 +880,146 @@
 	<script src="js/jquery-2.1.3.min.js"></script>
 	<script src="js/plugins.js"></script>
 	<script src="js/main.js"></script>
+
+	<!-- Custom Interactive Script (Canvas Particles, Scroll Reveals) -->
+	<script>
+		// Floating Node Canvas Animation
+		(function() {
+			var canvas = document.getElementById('hero-canvas');
+			if (!canvas) return;
+			var ctx = canvas.getContext('2d');
+			var particles = [];
+			var maxParticles = 60;
+			var mouse = { x: null, y: null, radius: 150 };
+
+			function resizeCanvas() {
+				canvas.width = canvas.parentElement.offsetWidth;
+				canvas.height = canvas.parentElement.offsetHeight;
+			}
+			resizeCanvas();
+			window.addEventListener('resize', resizeCanvas);
+
+			window.addEventListener('mousemove', function(e) {
+				var rect = canvas.getBoundingClientRect();
+				mouse.x = e.clientX - rect.left;
+				mouse.y = e.clientY - rect.top;
+			});
+
+			window.addEventListener('mouseleave', function() {
+				mouse.x = null;
+				mouse.y = null;
+			});
+
+			class Particle {
+				constructor() {
+					this.x = Math.random() * canvas.width;
+					this.y = Math.random() * canvas.height;
+					this.vx = (Math.random() - 0.5) * 0.6;
+					this.vy = (Math.random() - 0.5) * 0.6;
+					this.size = Math.random() * 2 + 1;
+				}
+				update() {
+					this.x += this.vx;
+					this.y += this.vy;
+
+					if (this.x < 0 || this.x > canvas.width) this.vx = -this.vx;
+					if (this.y < 0 || this.y > canvas.height) this.vy = -this.vy;
+
+					// Mouse interaction
+					if (mouse.x !== null && mouse.y !== null) {
+						var dx = mouse.x - this.x;
+						var dy = mouse.y - this.y;
+						var dist = Math.sqrt(dx * dx + dy * dy);
+						if (dist < mouse.radius) {
+							var force = (mouse.radius - dist) / mouse.radius;
+							this.x -= (dx / dist) * force * 1.2;
+							this.y -= (dy / dist) * force * 1.2;
+						}
+					}
+				}
+				draw() {
+					ctx.fillStyle = 'rgba(99, 102, 241, 0.4)';
+					ctx.beginPath();
+					ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+					ctx.fill();
+				}
+			}
+
+			for (var i = 0; i < maxParticles; i++) {
+				particles.push(new Particle());
+			}
+
+			function animate() {
+				ctx.clearRect(0, 0, canvas.width, canvas.height);
+				
+				// Draw connections
+				for (var i = 0; i < particles.length; i++) {
+					particles[i].update();
+					particles[i].draw();
+
+					for (var j = i + 1; j < particles.length; j++) {
+						var dx = particles[i].x - particles[j].x;
+						var dy = particles[i].y - particles[j].y;
+						var dist = Math.sqrt(dx * dx + dy * dy);
+
+						if (dist < 100) {
+							ctx.strokeStyle = 'rgba(6, 182, 212, ' + (1 - dist/100) * 0.15 + ')';
+							ctx.lineWidth = 0.8;
+							ctx.beginPath();
+							ctx.moveTo(particles[i].x, particles[i].y);
+							ctx.lineTo(particles[j].x, particles[j].y);
+							ctx.stroke();
+						}
+					}
+				}
+				requestAnimationFrame(animate);
+			}
+			animate();
+		})();
+
+		// Intersection Observer for scroll-reveals
+		(function() {
+			var reveals = document.querySelectorAll('.reveal');
+			if ('IntersectionObserver' in window) {
+				var observer = new IntersectionObserver(function(entries) {
+					entries.forEach(function(entry) {
+						if (entry.isIntersecting) {
+							entry.target.classList.add('active');
+						}
+					});
+				}, { threshold: 0.05, rootMargin: '0px 0px -50px 0px' });
+
+				reveals.forEach(function(el) {
+					observer.observe(el);
+				});
+			} else {
+				// Fallback
+				reveals.forEach(function(el) {
+					el.classList.add('active');
+				});
+			}
+		})();
+
+		// Live Local timestamps for Spring Boot Terminal logs
+		(function() {
+			var logTimeSpans = document.querySelectorAll('.log-time');
+			if (logTimeSpans.length === 0) return;
+			var now = new Date();
+			var baseTime = now.getTime();
+			var offsets = [0, 150, 480]; // ms offsets for incremental logs
+			logTimeSpans.forEach(function(el, index) {
+				var logDate = new Date(baseTime + (offsets[index] || 0));
+				var dateStr = logDate.getFullYear() + '-' + 
+					String(logDate.getMonth() + 1).padStart(2, '0') + '-' + 
+					String(logDate.getDate()).padStart(2, '0');
+				var timeStr = String(logDate.getHours()).padStart(2, '0') + ':' + 
+					String(logDate.getMinutes()).padStart(2, '0') + ':' + 
+					String(logDate.getSeconds()).padStart(2, '0');
+				var msStr = String(logDate.getMilliseconds()).padStart(3, '0');
+				el.textContent = dateStr + ' ' + timeStr + '.' + msStr;
+			});
+		})();
+	</script>
 
 </body>
 

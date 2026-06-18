@@ -137,27 +137,27 @@
 	/*-----------------------------------------------------*/
   	/* Navigation Menu
    ------------------------------------------------------ */  
-   var toggleButton = $('.menu-toggle'),
-       nav = $('.main-navigation');
+    var toggleButton = $('.menu-toggle'),
+        nav = $('.main-navigation');
 
-   // toggle button
-   toggleButton.on('click', function(e) {
-
+    // toggle button
+    toggleButton.on('click', function(e) {
 		e.preventDefault();
 		toggleButton.toggleClass('is-clicked');
-		nav.slideToggle();
-
 	});
 
-   // nav items
+    // nav items - close menu on click
   	nav.find('li a').on("click", function() {   
-
-   	// update the toggle button 		
-   	toggleButton.toggleClass('is-clicked'); 
-   	// fadeout the navigation panel
-   	nav.fadeOut();   		
-   	     
+		toggleButton.removeClass('is-clicked');
   	});
+
+    // close menu when clicking outside on the backdrop (handles click and mobile touch)
+    $('#main-nav-wrap').on('click touchstart', function(e) {
+        if (e.target === this) {
+            toggleButton.removeClass('is-clicked');
+            e.preventDefault(); // prevent ghost click delays
+        }
+    });
 
 
    /*---------------------------------------------------- */
@@ -216,57 +216,59 @@
 	/*	contact form
 	------------------------------------------------------ */
 
-	/* local validation */
-// 	$('#contactForm').validate({
-// 		sLoader.fadeOut(); 
-// 	       $('#message-warning').hide();
-// 	       $('#contactForm').fadeOut();
-// 	       $('#message-success').fadeIn();
+	/* submit via AJAX to Formspree */
+	$('#contactForm').on('submit', function(e) {
+		e.preventDefault();
 
-// 		/* submit via ajax */
-// 		submitHandler: function(form) {
+		var form = $(this);
+		var sLoader = $('#submit-loader');
+		var messageSuccess = $('#message-success');
+		var messageWarning = $('#message-warning');
 
-// 			var sLoader = $('#submit-loader');
+		// Hide existing messages and show loader
+		messageWarning.fadeOut();
+		messageSuccess.fadeOut();
+		sLoader.fadeIn();
 
-// 			$.ajax({      	
-
-// 		      type: "POST",
-// 		      url: "inc/sendEmail.php",
-// 		      data: $(form).serialize(),
-// 		      beforeSend: function() { 
-
-// 		      	sLoader.fadeIn(); 
-
-// 		      },
-// 		      success: function(msg) {
-
-// 	            // Message was sent
-// 	            if (msg == 'OK') {
-// 	            	sLoader.fadeOut(); 
-// 	               $('#message-warning').hide();
-// 	               $('#contactForm').fadeOut();
-// 	               $('#message-success').fadeIn();   
-// 	            }
-// 	            // There was an error
-// 	            else {
-// 	            	sLoader.fadeOut(); 
-// 	               $('#message-warning').html(msg);
-// 		            $('#message-warning').fadeIn();
-// 	            }
-
-// 		      },
-// 		      error: function() {
-
-// 		      	sLoader.fadeOut(); 
-// 		      	$('#message-warning').html("Something went wrong. Please try again.");
-// 		         $('#message-warning').fadeIn();
-
-// 		      }
-
-// 	      });     		
-//   		}
-
-// 	});
+		// Submit via fetch to Formspree action URL
+		fetch(form.attr('action'), {
+			method: 'POST',
+			body: new FormData(this),
+			headers: {
+				'Accept': 'application/json'
+			}
+		})
+		.then(function(response) {
+			sLoader.fadeOut();
+			if (response.ok) {
+				// Form submitted successfully
+				form.fadeOut(function() {
+					messageSuccess.fadeIn(function() {
+						setTimeout(function() {
+							messageSuccess.fadeOut(function() {
+								form.fadeIn();
+							});
+						}, 4000);
+					});
+				});
+				form.trigger('reset');
+			} else {
+				// Server returned an error status
+				response.json().then(function(data) {
+					var errorMsg = "Something went wrong. Please check your details and try again.";
+					if (data && data.errors) {
+						errorMsg = data.errors.map(function(err) { return err.message; }).join(", ");
+					}
+					messageWarning.html(errorMsg).fadeIn();
+				});
+			}
+		})
+		.catch(function(error) {
+			// Network error or fetch failed
+			sLoader.fadeOut();
+			messageWarning.html("Something went wrong. Please check your connection and try again.").fadeIn();
+		});
+	});
 
 
  	/*----------------------------------------------------- */
