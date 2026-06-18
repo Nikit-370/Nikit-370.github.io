@@ -1,0 +1,1554 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+/* ===================================================================
+ * Design Tokens & Global Overrides
+ * =================================================================== */
+:root {
+    --bg-darker: #090d16;
+    --bg-dark: #0f172a;
+    --border-slate: #1e293b;
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --accent-indigo: #6366f1;
+    --accent-cyan: #06b6d4;
+    --accent-sky: #38bdf8;
+    --gradient-primary: linear-gradient(135deg, #6366f1 0%, #06b6d4 100%);
+}
+
+html, body {
+    background-color: var(--bg-darker) !important;
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    color: var(--text-secondary) !important;
+}
+
+h1, h2, h3, h4, h5, h6, .logo a {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    color: var(--text-primary) !important;
+}
+
+a {
+    color: var(--accent-sky);
+    text-decoration: none;
+}
+
+a:hover, a:focus, a:active {
+    color: var(--accent-cyan) !important;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--bg-darker);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--border-slate);
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-indigo);
+}
+
+/* ===================================================================
+ * Preloader
+ * =================================================================== */
+#preloader {
+    background: var(--bg-darker) !important;
+}
+#loader {
+    border-left: 3px solid rgba(99, 102, 241, 0.15) !important;
+    border-right: 3px solid rgba(99, 102, 241, 0.15) !important;
+    border-bottom: 3px solid rgba(99, 102, 241, 0.15) !important;
+    border-top: 3px solid var(--accent-indigo) !important;
+}
+
+/* ===================================================================
+ * Responsive Horizontal Navbar
+ * =================================================================== */
+header {
+    width: 100% !important;
+    height: 70px !important;
+    min-height: 70px !important;
+    position: fixed !important;
+    left: 0 !important;
+    top: 0 !important;
+    background: rgba(9, 13, 22, 0.8) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    border-bottom: 1px solid rgba(30, 41, 59, 0.5) !important;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15) !important;
+    z-index: 9999 !important;
+    display: block !important;
+}
+
+header .bar {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 0 30px !important;
+    height: 70px !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    background: transparent !important;
+}
+
+header .logo {
+    float: none !important;
+    margin: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+header .logo a {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 2.1rem !important;
+    font-weight: 800 !important;
+    color: var(--text-primary) !important;
+    text-shadow: none !important;
+    margin: 0 !important;
+    letter-spacing: -0.5px !important;
+}
+
+/* On Desktop (width > 768px) */
+@media only screen and (min-width: 769px) {
+    .menu-toggle {
+        display: none !important;
+    }
+    #main-nav-wrap {
+        display: block !important;
+        position: static !important;
+        width: auto !important;
+        background: transparent !important;
+    }
+    .main-navigation {
+        display: flex !important;
+        background: transparent !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        height: auto !important;
+        align-items: center !important;
+        gap: 2.5rem !important;
+    }
+    .main-navigation > li {
+        display: inline-block !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    .main-navigation li a {
+        padding: 1rem 0 !important;
+        color: var(--text-secondary) !important;
+        font-family: 'Plus Jakarta Sans', sans-serif !important;
+        font-weight: 600 !important;
+        font-size: 1.4rem !important;
+        text-transform: uppercase !important;
+        letter-spacing: 1px !important;
+        transition: color 0.3s ease !important;
+        position: relative !important;
+    }
+    .main-navigation li a::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: var(--gradient-primary);
+        transition: width 0.3s ease;
+    }
+    .main-navigation li a:hover {
+        color: var(--text-primary) !important;
+        padding-left: 0 !important; /* disable default template's padding-left indent */
+    }
+    .main-navigation li a:hover::after {
+        width: 100%;
+    }
+    .main-navigation li.current a {
+        color: var(--accent-sky) !important;
+    }
+    .main-navigation li.current a::after {
+        width: 100%;
+        background: var(--accent-sky);
+    }
+    .intro-info {
+        display: flex !important;
+        align-items: center !important;
+        gap: 3.5rem !important;
+        margin-top: 4.2rem !important;
+        text-align: left !important;
+    }
+    
+    .intro-info img {
+        float: none !important;
+        flex-shrink: 0 !important;
+        margin: 0 !important;
+    }
+    
+    .intro-info-content {
+        flex: 1 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        text-align: left !important;
+    }
+    
+    .intro-info .lead {
+        padding-left: 0 !important;
+        margin-bottom: 1.5rem !important;
+        text-align: left !important;
+    }
+}
+
+/* On Mobile/Tablet (width <= 768px) */
+@media only screen and (max-width: 768px) {
+    header .bar {
+        padding: 0 20px !important;
+    }
+    .menu-toggle {
+        display: block !important;
+        margin: 0 !important;
+        order: 2 !important; /* push menu toggle to right */
+        z-index: 10000 !important; /* keep toggle above sliding nav */
+    }
+    header .logo {
+        order: 1 !important;
+    }
+    #main-nav-wrap {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        z-index: 9999 !important;
+        pointer-events: none !important;
+        background: rgba(9, 13, 22, 0) !important;
+        backdrop-filter: blur(0px) !important;
+        -webkit-backdrop-filter: blur(0px) !important;
+        transition: background 0.4s ease, backdrop-filter 0.4s ease, -webkit-backdrop-filter 0.4s ease !important;
+    }
+    /* Mobile navbar side drawer layout - opening from left to right */
+    .main-navigation {
+        position: fixed !important;
+        top: 0 !important;
+        left: -280px !important; /* initial state: hidden off-screen left */
+        width: 280px !important;
+        height: 100vh !important;
+        background: #090d16 !important; /* solid deep dark theme match */
+        border-right: 1px solid var(--border-slate) !important;
+        border-bottom: none !important;
+        padding: 90px 24px 30px !important;
+        box-shadow: 10px 0 30px rgba(0, 0, 0, 0.5) !important;
+        transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+        display: block !important;
+        pointer-events: auto !important;
+        cursor: default !important; /* reset backdrop pointer cursor inside drawer */
+    }
+
+    /* Toggle state using sibling selector from menu-toggle.is-clicked */
+    .menu-toggle.is-clicked ~ #main-nav-wrap {
+        pointer-events: auto !important;
+        background: rgba(9, 13, 22, 0.6) !important;
+        backdrop-filter: blur(4px) !important;
+        -webkit-backdrop-filter: blur(4px) !important;
+        cursor: pointer !important; /* fix mobile tap/click delegation bug */
+    }
+    .menu-toggle.is-clicked ~ #main-nav-wrap .main-navigation {
+        transform: translateX(280px) !important;
+    }
+
+    .main-navigation > li {
+        display: block !important;
+        margin: 0 !important;
+        padding: 1.2rem 0 !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+        text-align: left !important;
+    }
+    .main-navigation > li:last-child {
+        border-bottom: none !important;
+    }
+    .main-navigation li a {
+        display: block !important;
+        color: var(--text-primary) !important;
+        font-family: 'Plus Jakarta Sans', sans-serif !important;
+        font-weight: 600 !important;
+        font-size: 1.5rem !important;
+        padding: 0.2rem 0 !important;
+        text-align: left !important;
+        transition: color 0.3s ease !important;
+        text-transform: uppercase !important;
+        letter-spacing: 1px !important;
+    }
+    .main-navigation li a:hover {
+        color: var(--accent-cyan) !important;
+        padding-left: 0 !important;
+    }
+    .menu-toggle span, .menu-toggle span::before, .menu-toggle span::after {
+        background: var(--text-primary) !important;
+    }
+    .menu-toggle.is-clicked span {
+        background: transparent !important; /* hide middle hamburger bar when active */
+    }
+    .menu-toggle.is-clicked span::before, .menu-toggle.is-clicked span::after {
+        background-color: var(--accent-cyan) !important;
+    }
+
+    /* Fixed responsive section heights and paddings to prevent gaps */
+    #about, #resume, #portfolio, #contact {
+        padding-top: 6rem !important;
+        padding-bottom: 6rem !important;
+    }
+    
+    .intro-info {
+        text-align: center !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        margin-right: 0 !important;
+        margin-left: 0 !important;
+    }
+    .intro-info img {
+        float: none !important;
+        margin: 0 auto 2.5rem !important;
+    }
+    .intro-info .lead {
+        padding-left: 0 !important;
+        text-align: center !important;
+        font-size: 1.8rem !important;
+        margin: 0 auto !important;
+        width: 100% !important;
+    }
+    .about-content {
+        margin-top: 3rem !important;
+    }
+
+    /* Auto-expand and vertically center intro section on mobile */
+    #intro {
+        height: auto !important;
+        min-height: 100vh !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        padding-top: 100px !important;
+        padding-bottom: 120px !important;
+    }
+    
+    .intro-content {
+        display: block !important;
+        transform: none !important;
+        width: 100% !important;
+    }
+
+    /* Stats responsive border layout */
+    #stats .stat {
+        border-right: none !important;
+        border-bottom: 1px solid rgba(30, 41, 59, 0.3) !important;
+        padding-bottom: 3rem !important;
+        margin-bottom: 3rem !important;
+        min-height: auto !important;
+    }
+    #stats .stat:last-child {
+        border-bottom: none !important;
+        margin-bottom: 0 !important;
+        padding-bottom: 0 !important;
+    }
+    
+    /* Contact Form Buttons positioning on mobile */
+    #contactForm .form-field {
+        justify-content: center !important;
+    }
+}
+
+/* ===================================================================
+ * Hero / Intro Section
+ * =================================================================== */
+#intro {
+    background: var(--bg-darker) radial-gradient(circle at 50% 50%, rgba(99, 102, 241, 0.25) 0%, rgba(6, 182, 212, 0.15) 50%, var(--bg-darker) 100%) !important;
+    position: relative;
+    border-bottom: 1px solid var(--border-slate);
+}
+
+.intro-overlay {
+    background: transparent !important;
+}
+
+.intro-social li a:hover, .intro-social li a:focus {
+    color: var(--accent-cyan) !important;
+}
+
+.intro-content h1 {
+    font-weight: 800 !important;
+    letter-spacing: -2px !important;
+    background: linear-gradient(135deg, #c7d2fe 0%, #38bdf8 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    text-shadow: none !important;
+}
+
+.intro-content h5 {
+    color: var(--accent-indigo) !important;
+    font-family: 'JetBrains Mono', monospace !important;
+    font-weight: 600 !important;
+    letter-spacing: 4px !important;
+    font-size: 1.6rem !important;
+}
+
+.intro-position {
+    margin-top: 2rem !important;
+}
+
+.intro-position span {
+    background: rgba(30, 41, 59, 0.5) !important;
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    color: var(--text-secondary) !important;
+    padding: 0.6rem 1.6rem !important;
+    border-radius: 30px !important;
+    font-family: 'JetBrains Mono', monospace !important;
+    font-size: 1.2rem !important;
+    display: inline-block !important;
+    margin: 0.5rem !important;
+    text-shadow: none !important;
+    text-transform: none !important;
+}
+
+/* ===================================================================
+ * About & Skill Section
+ * =================================================================== */
+#about {
+    background: var(--bg-darker) !important;
+    border-bottom: 1px solid var(--border-slate);
+}
+
+#about h2 {
+    font-weight: 700 !important;
+}
+
+#about h3 {
+    font-weight: 600 !important;
+    border-bottom: 1px solid var(--border-slate);
+    padding-bottom: 1rem;
+}
+
+.intro-info img {
+    width: 14rem !important;
+    height: 14rem !important;
+    border-radius: 50% !important;
+    border: 3px solid var(--accent-indigo) !important;
+    box-shadow: 0 0 25px rgba(99, 102, 241, 0.25) !important;
+    transition: transform 0.3s ease !important;
+    object-fit: cover;
+}
+
+.intro-info img:hover {
+    transform: scale(1.05) !important;
+}
+
+.intro-info .lead {
+    color: var(--text-primary) !important;
+    font-size: 2rem !important;
+    font-weight: 400 !important;
+}
+
+.info-list li {
+    border-bottom: 1px solid var(--border-slate) !important;
+    color: var(--text-secondary) !important;
+}
+
+.info-list li strong {
+    color: var(--text-primary) !important;
+}
+
+/* Premium Skills Section Styling */
+.skill-bars {
+    list-style: none !important;
+    margin: 6rem 0 3rem !important;
+    padding: 0 !important;
+}
+
+.skill-bars li {
+    position: relative !important;
+    height: auto !important;
+    background: transparent !important;
+    padding-bottom: 1.5rem !important;
+    margin-bottom: 3.5rem !important;
+    border: none !important;
+    box-shadow: none !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.skill-bars li::before {
+    content: "" !important;
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 8px !important;
+    background: var(--border-slate) !important;
+    border-radius: 4px !important;
+}
+
+.skill-bars li strong {
+    position: static !important;
+    display: block !important;
+    width: 100% !important;
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-weight: 700 !important;
+    color: var(--text-primary) !important;
+    font-size: 1.4rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    margin-bottom: 0.8rem !important;
+    line-height: 1.4 !important;
+}
+
+.skill-bars li .progress {
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    height: 8px !important;
+    border-radius: 4px !important;
+    background: linear-gradient(90deg, var(--accent-indigo), var(--accent-cyan)) !important;
+    box-shadow: 0 0 10px rgba(6, 182, 212, 0.35) !important;
+    margin: 0 !important;
+}
+
+.skill-bars li .progress span {
+    display: none !important;
+}
+
+/* ===================================================================
+ * Premium Button Styling Overrides
+ * =================================================================== */
+.button, button, html input[type="button"], input[type="reset"], input[type="submit"] {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    padding: 1.5rem 3rem !important;
+    height: auto !important;
+    line-height: normal !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+}
+
+.button.button-primary, button.submitform {
+    background: var(--gradient-primary) !important;
+    color: #ffffff !important;
+    border: none !important;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.35) !important;
+}
+
+.button.button-primary:hover, button.submitform:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: 0 8px 25px rgba(99, 102, 241, 0.5) !important;
+    color: #ffffff !important;
+}
+
+.button.stroke {
+    border: 2px solid var(--accent-indigo) !important;
+    color: #ffffff !important;
+    background: transparent !important;
+}
+
+.button.stroke:hover {
+    background: var(--accent-indigo) !important;
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4) !important;
+    color: #ffffff !important;
+    transform: translateY(-3px) !important;
+}
+
+/* ===================================================================
+ * Resume Timeline Section
+ * =================================================================== */
+#resume {
+    background: var(--bg-dark) !important;
+    border-bottom: 1px solid var(--border-slate);
+}
+
+#resume .resume-header h2 {
+    color: var(--accent-sky) !important;
+    font-weight: 800 !important;
+}
+
+#resume .timeline-wrap::before {
+    background: rgba(99, 102, 241, 0.15) !important;
+}
+
+#resume .timeline-ico {
+    background: var(--bg-dark) !important;
+    border: 2px solid var(--accent-indigo) !important;
+    color: var(--accent-sky) !important;
+    box-shadow: 0 0 15px rgba(99, 102, 241, 0.2) !important;
+    transition: all 0.3s ease !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+#resume .timeline-ico i {
+    position: static !important;
+    left: auto !important;
+    top: auto !important;
+    margin: 0 !important;
+}
+
+#resume .timeline-block:hover .timeline-ico {
+    background: var(--accent-indigo) !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.5) !important;
+}
+
+#resume .timeline-header h3 {
+    font-weight: 700 !important;
+    color: var(--text-primary);
+}
+
+#resume .timeline-header p {
+    font-family: 'JetBrains Mono', monospace !important;
+    color: var(--accent-cyan) !important;
+    font-weight: 500;
+}
+
+#resume .timeline-content h4 a {
+    color: var(--text-primary) !important;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+#resume .timeline-content h4 a:hover {
+    color: var(--accent-sky) !important;
+}
+
+/* ===================================================================
+ * Portfolio Showcase & Image Unblurring Fixes
+ * =================================================================== */
+#portfolio {
+    background: var(--bg-darker) !important;
+    border-bottom: 1px solid var(--border-slate);
+}
+
+#portfolio h2 {
+    font-weight: 800 !important;
+}
+
+#portfolio h5 {
+    color: var(--accent-indigo) !important;
+}
+
+.folio-item .item-wrap {
+    background: var(--bg-dark) !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+    border: 1px solid var(--border-slate) !important;
+    transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+    padding-right: 0 !important; /* remove original template padding-right bias */
+    position: relative !important;
+}
+
+.folio-item .item-wrap:hover {
+    transform: translateY(-6px) !important;
+    box-shadow: 0 12px 30px rgba(99, 102, 241, 0.15) !important;
+    border-color: var(--accent-indigo) !important;
+}
+
+/* Restores bright, clear, unblurred images by default */
+.folio-item .item-wrap img {
+    width: 100% !important;
+    height: 250px !important;
+    object-fit: cover !important;
+    display: block !important;
+    transition: transform 0.5s ease !important;
+    backface-visibility: hidden !important;
+    transform: translateZ(0) !important;
+}
+
+.folio-item .item-wrap:hover img {
+    transform: scale(1.06) !important;
+}
+
+/* Dark overlay and blur applies ONLY on hover */
+.folio-item .overlay {
+    background: transparent !important;
+    backdrop-filter: blur(0px) !important;
+    -webkit-backdrop-filter: blur(0px) !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    transition: all 0.4s ease !important;
+}
+
+.folio-item:hover .overlay {
+    background: rgba(9, 13, 22, 0.85) !important;
+    backdrop-filter: blur(4px) !important;
+    -webkit-backdrop-filter: blur(4px) !important;
+}
+
+.folio-item .folio-title {
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    font-size: 2rem !important;
+}
+
+.folio-item .folio-types {
+    font-family: 'JetBrains Mono', monospace !important;
+    color: var(--accent-sky) !important;
+    font-size: 1.2rem !important;
+}
+
+/* Modals Refined (Fixed Stacked link-box Buttons) */
+.popup-modal {
+    background: var(--bg-dark) !important;
+    border-radius: 12px !important;
+    border: 1px solid var(--border-slate) !important;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6) !important;
+}
+
+.popup-modal .description-box {
+    background: var(--bg-dark) !important;
+    padding: 3rem !important;
+}
+
+.popup-modal h4 {
+    font-weight: 700 !important;
+    margin-bottom: 1.5rem !important;
+}
+
+.popup-modal p {
+    color: var(--text-secondary) !important;
+    font-size: 1.5rem !important;
+    line-height: 2.5rem !important;
+}
+
+.popup-modal .categories {
+    font-family: 'JetBrains Mono', monospace !important;
+    color: var(--accent-cyan) !important;
+    border-bottom: 1px solid var(--border-slate) !important;
+    padding-bottom: 1.5rem !important;
+    margin-bottom: 1.5rem !important;
+}
+
+.popup-modal .link-box {
+    background: var(--bg-dark) !important;
+    padding: 2rem 3rem 3rem !important;
+    display: flex !important;
+    justify-content: flex-start !important;
+    gap: 1.5rem !important;
+    width: auto !important;
+    overflow: visible !important;
+    border-top: 1px solid var(--border-slate) !important;
+}
+
+.popup-modal .link-box a {
+    float: none !important;
+    width: auto !important;
+    line-height: normal !important;
+    display: inline-block !important;
+    font-size: 1.3rem !important;
+    letter-spacing: 1px !important;
+    border: none !important;
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    padding: 1.2rem 2.8rem !important;
+    border-radius: 6px !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+}
+
+.popup-modal .link-box a:first-child {
+    background: var(--gradient-primary) !important;
+    color: #ffffff !important;
+}
+
+.popup-modal .link-box a:first-child:hover {
+    box-shadow: 0 0 15px rgba(99, 102, 241, 0.4) !important;
+}
+
+.popup-modal .link-box a.popup-modal-dismiss {
+    background: transparent !important;
+    color: #cbd5e1 !important;
+    border: 1px solid var(--border-slate) !important;
+    margin-left: 0 !important; /* reset margin-left */
+}
+
+.popup-modal .link-box a.popup-modal-dismiss:hover {
+    background: rgba(30, 41, 59, 0.4) !important;
+    color: #ffffff !important;
+    border-color: #cbd5e1 !important;
+}
+
+/* ===================================================================
+ * Stats & Contact Section (Fixed Form buttons horizontal)
+ * =================================================================== */
+#stats {
+    background: var(--bg-darker) !important;
+    border-top: 1px solid var(--border-slate) !important;
+    border-bottom: 1px solid var(--border-slate) !important;
+}
+
+#stats .stat {
+    border-right: 1px solid rgba(30, 41, 59, 0.3) !important;
+}
+
+#stats .stat-count {
+    font-weight: 800 !important;
+}
+
+#stats .stat-title {
+    font-family: 'JetBrains Mono', monospace !important;
+    color: var(--text-secondary) !important;
+    text-transform: none !important;
+}
+
+#stats .icon-part i {
+    color: var(--accent-sky) !important;
+}
+
+#contact {
+    background: var(--bg-dark) !important;
+}
+
+#contact h2 {
+    font-weight: 800 !important;
+}
+
+#contact h5 {
+    color: var(--accent-indigo) !important;
+}
+
+#contactForm .form-field {
+    display: flex !important;
+    gap: 1.5rem !important;
+    flex-wrap: wrap !important;
+}
+
+#contactForm input, #contactForm textarea {
+    width: 100% !important;
+    background: rgba(9, 13, 22, 0.5) !important;
+    border: 1px solid var(--border-slate) !important;
+    color: var(--text-primary) !important;
+    border-radius: 8px !important;
+    padding: 1.6rem 2rem !important;
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    transition: all 0.3s ease !important;
+}
+
+#contactForm input:focus, #contactForm textarea:focus {
+    border-color: var(--accent-indigo) !important;
+    box-shadow: 0 0 10px rgba(99, 102, 241, 0.25) !important;
+    outline: none;
+}
+
+#contactForm button.submitform {
+    margin-top: 2rem !important;
+    width: auto !important;
+    display: inline-block !important;
+    background: var(--gradient-primary) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    padding: 1.6rem 3.2rem !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+}
+
+#contactForm button.submitform:hover {
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.3) !important;
+    transform: translateY(-2px) !important;
+}
+
+#contactForm button[type="reset"] {
+    background: transparent !important;
+    color: var(--text-secondary) !important;
+    border: 1px solid var(--border-slate) !important;
+    margin-right: 0 !important; /* reset margin-right spacing to use grid gap */
+}
+
+#contactForm button[type="reset"]:hover {
+    background: rgba(30, 41, 59, 0.4) !important;
+    color: #ffffff !important;
+    border-color: var(--text-secondary) !important;
+}
+
+.contact-info .icon i {
+    color: var(--accent-sky) !important;
+    background: var(--bg-darker) !important;
+    border: 1px solid rgba(99, 102, 241, 0.3) !important;
+    box-shadow: 0 0 15px rgba(99, 102, 241, 0.15) !important;
+}
+
+.contact-info h5 {
+    color: var(--text-primary) !important;
+}
+
+/* ===================================================================
+ * Footer & Back to Top Fixes
+ * =================================================================== */
+footer {
+    background: var(--bg-darker) !important;
+    border-top: 1px solid var(--border-slate) !important;
+}
+
+footer a {
+    color: #cbd5e1 !important;
+}
+
+footer a:hover {
+    color: var(--accent-sky) !important;
+}
+
+.footer-social li a i {
+    color: #cbd5e1 !important;
+    transition: all 0.3s ease !important;
+}
+
+.footer-social li a:hover i {
+    color: var(--accent-sky) !important;
+    transform: scale(1.15) !important;
+}
+
+#go-top {
+    position: fixed !important;
+    bottom: 2.5rem !important;
+    right: 2.5rem !important;
+    z-index: 9999 !important;
+}
+
+#go-top a {
+    background: var(--accent-indigo) !important;
+    border-radius: 8px !important; /* round square boxy feel */
+    height: 5rem !important;
+    width: 5rem !important;
+    line-height: 5rem !important;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3) !important;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+}
+
+#go-top a:hover {
+    background: var(--accent-cyan) !important;
+    box-shadow: 0 6px 20px rgba(6, 182, 212, 0.5) !important;
+    transform: translateY(-3px) !important;
+}
+
+/* ===================================================================
+ * Interactive Canvas & Animation Features (V6)
+ * =================================================================== */
+#hero-canvas {
+    display: block !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    z-index: 1 !important;
+    pointer-events: none !important;
+}
+
+/* Scroll Reveal Animation Transitions */
+.reveal {
+    opacity: 0 !important;
+    transform: translateY(30px) !important;
+    transition: opacity 0.8s cubic-bezier(0.25, 0.8, 0.25, 1), transform 0.8s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+}
+.reveal.active {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+/* Tech Stack Badge Layouts */
+.tech-stack-badges {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 1rem !important;
+    margin-top: 2rem !important;
+    justify-content: flex-start !important;
+}
+
+@media only screen and (max-width: 768px) {
+    .tech-stack-badges {
+        justify-content: center !important;
+    }
+}
+
+.tech-badge {
+    background: rgba(99, 102, 241, 0.1) !important;
+    border: 1px solid rgba(99, 102, 241, 0.2) !important;
+    color: var(--text-primary) !important;
+    font-family: 'JetBrains Mono', monospace !important;
+    font-size: 1.3rem !important;
+    padding: 0.5rem 1.2rem !important;
+    border-radius: 6px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 0.6rem !important;
+    transition: all 0.3s ease !important;
+}
+
+.tech-badge i {
+    color: var(--accent-cyan) !important;
+    transition: transform 0.3s ease !important;
+}
+
+.tech-badge:hover {
+    background: rgba(99, 102, 241, 0.2) !important;
+    border-color: var(--accent-sky) !important;
+    box-shadow: 0 0 10px rgba(99, 102, 241, 0.3) !important;
+    transform: translateY(-2px) !important;
+}
+
+.tech-badge:hover i {
+    transform: rotate(360deg) !important;
+}
+
+/* Enhanced Glow Overrides */
+.folio-item .item-wrap:hover {
+    transform: translateY(-6px) !important;
+    border-color: var(--accent-cyan) !important;
+    box-shadow: 0 0 20px rgba(6, 182, 212, 0.35), 0 12px 30px rgba(99, 102, 241, 0.25) !important;
+}
+
+#resume .timeline-block:hover .timeline-ico {
+    background: var(--accent-indigo) !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 25px rgba(99, 102, 241, 0.6), 0 0 10px rgba(6, 182, 212, 0.4) !important;
+    border-color: var(--accent-cyan) !important;
+}
+
+/* ===================================================================
+ * Two-Column Hero Grid & Spring Boot IDE Overrides (V7)
+ * =================================================================== */
+.intro-grid-row {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    text-align: left !important;
+    max-width: 1200px !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+    gap: 4rem !important;
+}
+
+.intro-text-side {
+    text-align: left !important;
+    flex: 1 1 55% !important;
+}
+
+.intro-code-side {
+    flex: 1 1 45% !important;
+    display: flex !important;
+    justify-content: flex-end !important;
+}
+
+.intro-content h1 {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    text-align: left !important;
+    font-size: 7.2rem !important;
+    line-height: 1.15 !important;
+}
+
+.intro-tagline {
+    color: var(--text-secondary) !important;
+    font-size: 1.8rem !important;
+    line-height: 1.8 !important;
+    margin-top: 1.5rem !important;
+    margin-bottom: 2.5rem !important;
+    max-width: 600px !important;
+    text-shadow: none !important;
+    text-align: left !important;
+}
+
+.intro-position {
+    text-align: left !important;
+    margin-top: 2rem !important;
+}
+
+.intro-buttons {
+    display: flex !important;
+    gap: 1.5rem !important;
+    margin-top: 3rem !important;
+}
+
+.intro-buttons .button {
+    margin: 0 !important;
+}
+
+/* Mobile responsive scaling */
+@media only screen and (max-width: 768px) {
+    .intro-grid-row {
+        flex-direction: column !important;
+        text-align: center !important;
+        gap: 4rem !important;
+    }
+    
+    .intro-text-side {
+        text-align: center !important;
+        width: 100% !important;
+    }
+
+    .intro-code-side {
+        width: 100% !important;
+        justify-content: center !important;
+    }
+
+    .intro-content h1 {
+        text-align: center !important;
+        font-size: 5rem !important;
+    }
+
+    .intro-tagline {
+        text-align: center !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        font-size: 1.6rem !important;
+    }
+
+    .intro-position {
+        text-align: center !important;
+    }
+
+    .intro-buttons {
+        justify-content: center !important;
+        flex-wrap: wrap !important;
+    }
+}
+
+/* Mock IDE window styling */
+.mock-ide {
+    background: #0f172a !important; /* solid slate dark */
+    border: 1px solid rgba(99, 102, 241, 0.25) !important; /* premium glowing indigo border */
+    border-radius: 12px !important;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.6), 0 0 20px rgba(99, 102, 241, 0.15) !important;
+    overflow: hidden !important;
+    font-family: 'JetBrains Mono', 'Consolas', monospace !important;
+    width: 100% !important;
+    max-width: 480px !important;
+    margin: 0 auto !important;
+    text-align: left !important;
+}
+
+.ide-header {
+    background: #1e293b !important; /* header bar slate */
+    padding: 1rem 1.6rem !important;
+    display: flex !important;
+    align-items: center !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+.ide-dots {
+    display: flex !important;
+    gap: 0.6rem !important;
+    margin-right: 2rem !important;
+}
+
+.ide-dots .dot {
+    width: 10px !important;
+    height: 10px !important;
+    border-radius: 50% !important;
+    display: inline-block !important;
+}
+
+.ide-dots .dot.red { background: #ef4444 !important; }
+.ide-dots .dot.yellow { background: #eab308 !important; }
+.ide-dots .dot.green { background: #22c55e !important; }
+
+.ide-title {
+    color: var(--text-secondary) !important;
+    font-size: 1.2rem !important;
+    font-weight: 500 !important;
+}
+
+.ide-body {
+    padding: 1.6rem !important;
+    font-size: 1.2rem !important;
+    line-height: 1.5 !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+    background: #0b0f19 !important; /* solid deep dark editor background */
+}
+
+.ide-body pre {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+}
+
+.ide-body code {
+    background: transparent !important;
+    border: none !important;
+    color: #cbd5e1 !important;
+    font-family: 'JetBrains Mono', 'Consolas', monospace !important;
+}
+
+/* Java Code Syntax Highlight */
+.code-keyword { color: #f43f5e !important; font-weight: 600 !important; }
+.code-class { color: #38bdf8 !important; }
+.code-type { color: #06b6d4 !important; }
+.code-method { color: #a855f7 !important; }
+.code-string { color: #10b981 !important; }
+.code-annotation { color: #fb923c !important; }
+
+/* Terminal panel */
+.ide-terminal {
+    background: #04060a !important; /* pitch black terminal background */
+}
+
+.terminal-header {
+    background: #0d111d !important; /* dark slate header */
+    padding: 0.6rem 1.6rem !important;
+    color: var(--text-secondary) !important;
+    font-size: 1.1rem !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03) !important;
+}
+
+.terminal-body {
+    padding: 1.6rem !important;
+    font-size: 1.05rem !important;
+    line-height: 1.35 !important;
+    color: #cbd5e1 !important;
+}
+
+.term-green { color: #22c55e !important; font-weight: bold !important; white-space: pre !important; display: block !important; }
+.term-cyan { color: #06b6d4 !important; font-weight: bold !important; display: block !important; }
+.term-arrow { color: var(--accent-indigo) !important; font-weight: bold !important; }
+
+.cursor {
+    animation: blink 1s step-end infinite !important;
+    color: var(--accent-cyan) !important;
+    font-weight: bold !important;
+}
+
+@keyframes blink {
+    from, to { opacity: 0; }
+    50% { opacity: 1; }
+}
+
+@media only screen and (max-width: 480px) {
+    .ide-body {
+        font-size: 1.1rem !important;
+        padding: 1.2rem !important;
+    }
+    .terminal-body {
+        font-size: 0.95rem !important;
+        padding: 1.2rem !important;
+    }
+}
+
+/* Footer layout tuning */
+footer {
+    padding-top: 5rem !important;
+    padding-bottom: 5rem !important;
+}
+
+@media only screen and (max-width: 768px) {
+    footer {
+        text-align: center !important;
+        padding-top: 4rem !important;
+        padding-bottom: 4rem !important;
+    }
+    footer .social {
+        text-align: center !important;
+        margin-bottom: 2rem !important;
+        float: none !important;
+        width: 100% !important;
+    }
+    footer .copyright {
+        text-align: center !important;
+        width: 100% !important;
+    }
+}
+
+/* Spring Boot terminal logging format styles */
+.log-line {
+    display: block !important;
+    white-space: pre-wrap !important;
+    word-break: break-all !important;
+    margin-bottom: 0.4rem !important;
+}
+
+.log-time {
+    color: var(--text-secondary) !important;
+}
+
+/* Contact Form AJAX success/warning alerts styling */
+#message-success {
+    background: rgba(34, 197, 94, 0.1) !important;
+    border: 1px solid rgba(34, 197, 94, 0.2) !important;
+    color: #22c55e !important;
+    font-weight: 600 !important;
+    text-align: center !important;
+}
+
+#message-warning {
+    background: rgba(239, 68, 68, 0.1) !important;
+    border: 1px solid rgba(239, 68, 68, 0.2) !important;
+    color: #ef4444 !important;
+    font-weight: 600 !important;
+    text-align: center !important;
+}
+
+/* ===================================================================
+ * Section Width Expansion & Two-Column Timeline Squishing Fixes
+ * =================================================================== */
+@media only screen and (min-width: 769px) {
+    /* Expand global section row width for a more spacious, premium feel */
+    .row {
+        max-width: 1200px !important;
+    }
+
+    /* Expand the timeline container to match the wider layout */
+    #resume .resume-timeline {
+        max-width: 1200px !important;
+    }
+
+    /* Realign the timeline into a left-aligned stacked layout on desktop */
+    /* This gives the headings the full remaining width and prevents squishing */
+    #resume .timeline-wrap::before {
+        left: 3rem !important; /* shift vertical guide line left */
+    }
+
+    #resume .timeline-ico {
+        left: 3rem !important; /* shift icon left */
+        margin-left: -2.4rem !important; /* center the 4.8rem icon on the 3rem line */
+    }
+
+    #resume .timeline-header {
+        float: none !important;
+        width: auto !important;
+        padding-right: 0 !important;
+        text-align: left !important;
+        padding-left: 8rem !important; /* space to clear the left icon */
+        margin-bottom: 0.5rem !important;
+    }
+
+    #resume .timeline-content {
+        margin-left: 0 !important;
+        padding-left: 8rem !important; /* align content with the header */
+    }
+}
+
+/* ===================================================================
+ * Modern Glassmorphic Project Card Deck
+ * =================================================================== */
+.projects-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 30px !important;
+    margin-top: 40px !important;
+    padding-bottom: 30px !important;
+}
+
+.project-card {
+    background: rgba(15, 23, 42, 0.45) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    border-radius: 16px !important;
+    padding: 3rem !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    height: 100% !important;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    position: relative !important;
+    overflow: hidden !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2) !important;
+}
+
+.project-card::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.05) 0%, rgba(6, 182, 212, 0.05) 100%) !important;
+    z-index: 1 !important;
+    opacity: 0 !important;
+    transition: opacity 0.4s ease !important;
+}
+
+.project-card:hover {
+    transform: translateY(-8px) !important;
+    border-color: rgba(99, 102, 241, 0.3) !important;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 0 0 30px rgba(99, 102, 241, 0.15) !important;
+}
+
+.project-card:hover::before {
+    opacity: 1 !important;
+}
+
+.project-card-header,
+.project-card-body,
+.project-card-footer {
+    position: relative !important;
+    z-index: 2 !important;
+}
+
+/* Header styling */
+.project-card-header {
+    display: flex !important;
+    align-items: center !important;
+    gap: 1.5rem !important;
+    margin-bottom: 2rem !important;
+}
+
+.project-icon-box {
+    width: 50px !important;
+    height: 50px !important;
+    min-width: 50px !important;
+    border-radius: 12px !important;
+    background: rgba(99, 102, 241, 0.1) !important;
+    border: 1px solid rgba(99, 102, 241, 0.2) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: var(--accent-sky) !important;
+    font-size: 2rem !important;
+    transition: all 0.3s ease !important;
+}
+
+.project-card:hover .project-icon-box {
+    background: var(--gradient-primary) !important;
+    color: #ffffff !important;
+    border-color: transparent !important;
+    box-shadow: 0 0 15px rgba(99, 102, 241, 0.4) !important;
+}
+
+.project-title {
+    font-size: 2.2rem !important;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    margin: 0 !important;
+    line-height: 1.3 !important;
+}
+
+/* Body styling */
+.project-card-body {
+    flex-grow: 1 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.5rem !important;
+    margin-bottom: 2.5rem !important;
+}
+
+.project-description {
+    font-size: 1.4rem !important;
+    line-height: 2.2rem !important;
+    color: var(--text-secondary) !important;
+    margin: 0 !important;
+}
+
+.project-role {
+    font-size: 1.3rem !important;
+    line-height: 2rem !important;
+    color: var(--text-secondary) !important;
+    background: rgba(30, 41, 59, 0.25) !important;
+    border-left: 3px solid var(--accent-cyan) !important;
+    padding: 0.8rem 1.2rem !important;
+    border-radius: 0 8px 8px 0 !important;
+}
+
+.project-role strong {
+    color: var(--text-primary) !important;
+}
+
+/* Footer styling */
+.project-card-footer {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.8rem !important;
+    margin-top: auto !important;
+}
+
+.project-tech-stack {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 0.6rem !important;
+}
+
+.tech-tag {
+    font-family: 'JetBrains Mono', monospace !important;
+    font-size: 1.1rem !important;
+    padding: 0.3rem 0.8rem !important;
+    background: rgba(56, 189, 248, 0.06) !important;
+    border: 1px solid rgba(56, 189, 248, 0.15) !important;
+    color: var(--accent-sky) !important;
+    border-radius: 4px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+.project-link-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.8rem !important;
+    font-size: 1.3rem !important;
+    font-weight: 600 !important;
+    color: #ffffff !important;
+    background: transparent !important;
+    border: 1px solid var(--border-slate) !important;
+    padding: 1.2rem 2rem !important;
+    border-radius: 8px !important;
+    transition: all 0.3s ease !important;
+    width: 100% !important;
+    text-align: center !important;
+    cursor: pointer !important;
+}
+
+.project-link-btn:hover {
+    background: var(--gradient-primary) !important;
+    border-color: transparent !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 15px rgba(99, 102, 241, 0.3) !important;
+}
+
+/* Responsive Overrides */
+@media only screen and (max-width: 1024px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 24px !important;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .projects-grid {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+    .project-card {
+        padding: 2.5rem !important;
+    }
+}
+
+/* More Projects Button styling */
+.more-projects-container {
+    text-align: center !important;
+    margin-top: 5rem !important;
+}
+
+.more-projects-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 1rem !important;
+    font-size: 1.5rem !important;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    background: var(--gradient-primary) !important;
+    padding: 1.5rem 3.5rem !important;
+    border-radius: 50px !important;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3) !important;
+    cursor: pointer !important;
+}
+
+.more-projects-btn:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: 0 10px 25px rgba(6, 182, 212, 0.4), 0 0 15px rgba(99, 102, 241, 0.3) !important;
+    color: #ffffff !important;
+}
+
