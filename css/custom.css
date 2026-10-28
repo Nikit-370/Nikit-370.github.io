@@ -1598,12 +1598,20 @@ footer .footer-social li a:hover, footer .footer-social li a:focus {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
 }
 
-.social-badge svg {
+.social-badge svg,
+.social-badge img,
+.social-badge i {
     width: 1.3em !important;
     height: 1.3em !important;
     fill: currentColor !important;
     vertical-align: middle !important;
     transition: transform 0.3s ease !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    object-fit: contain !important;
+    font-size: 1.3em !important;
+    line-height: 1 !important;
 }
 
 .social-badge:hover {
@@ -1614,7 +1622,9 @@ footer .footer-social li a:hover, footer .footer-social li a:focus {
     box-shadow: 0 6px 20px rgba(6, 182, 212, 0.15), 0 0 10px rgba(6, 182, 212, 0.05) !important;
 }
 
-.social-badge:hover svg {
+.social-badge:hover svg,
+.social-badge:hover img,
+.social-badge:hover i {
     transform: scale(1.1) !important;
 }
 
